@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Для тебя ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background: url("https://images.unsplash.com/photo-1495567720989-cebdbdd97913") no-repeat center center/cover;
+    position: relative;
+}
+
+/* затемнение */
+body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.65);
+    top: 0;
+    left: 0;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    padding: 40px;
+    animation: fadeIn 1.5s ease;
+}
+
+h1 {
+    font-size: 52px;
+    background: linear-gradient(90deg, gold, #ffd700, #fff8dc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+p {
+    font-size: 20px;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+.btn {
+    margin-top: 40px;
+    padding: 15px 40px;
+    font-size: 18px;
+    background: gold;
+    color: black;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffd700;
+    transform: scale(1.1);
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+<h1>SALOM, ASALCHAM❤️</h1>
+
+<p>
+    Я не мастер громких признаний,
+    но я точно знаю одно —
+    ты стала очень важной частью моей жизни.
+</p>
+
+<p>
+    И этот маленький сайт —
+    мой способ сказать тебе это по-настоящему.
+</p>
+
+<p>
+    Нравится, как ты думаешь.
+    Нравится, какая ты настоящая.
+</p>
+
+<p>
+    Рядом с тобой всё становится спокойнее.
+    Даже самые обычные моменты —
+    вдруг становятся чем-то особенным.
+</p>
+
+<p>
+    И если честно,
+    я просто рад,
+    что именно ты рядом.
+</p>
+
+<p style="margin-top:40px; font-size:22px;">
+    14 FEVRAL BILAN ❤️
+</p>
+
+
+    <a href="page1.html">
+        <button class="btn">DAVOM ETISH 💫</button>
+    </a>
+</div>
+
+</body>
+</html>

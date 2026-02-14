@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Otkritkani</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    text-align: center;
+    overflow: hidden;
+    background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") no-repeat center center/cover;
+    position: relative;
+}
+
+/* затемнение поверх фото */
+body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    top: 0;
+    left: 0;
+}
+
+/* контейнер поверх фона */
+.container {
+    position: relative;
+    z-index: 2;
+    max-width: 420px;
+    padding: 40px;
+    backdrop-filter: blur(8px);
+    background: rgba(0, 0, 0, 0.35);
+    border-radius: 20px;
+}
+
+h2 {
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+input {
+    padding: 12px;
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+    background: #f4c27a;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ffd89b;
+    transform: scale(1.05);
+}
+
+#error {
+    margin-top: 15px;
+    color: #ffb3b3;
+}
+
+#confirmBlock {
+    display: none;
+    margin-top: 30px;
+}
+
+.confirm-btn {
+    margin: 10px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h2> Otkritkani ochish uchun 💌</h2>
+<p>Kodni yozing</p>
+
+<input type="password" id="password" placeholder="Birinch uchrashgan kun ">
+<button onclick="checkPassword()">Ochish</button>
+
+<p id="error"></p>
+
+<div id="confirmBlock">
+    <h3>Siz haqiqatan ham farishtamisiz? </h3>
+    <button class="confirm-btn" onclick="openCard()">Ha 💛</button>
+    <button class="confirm-btn" id="noBtn">Yoq 😏</button>
+</div>
+
+</div>
+
+<script>
+function checkPassword() {
+    const pass = document.getElementById("password").value.toLowerCase();
+
+    if (pass === "0724") {
+        document.getElementById("error").innerText = "";
+        document.getElementById("confirmBlock").style.display = "block";
+    } else {
+        document.getElementById("error").innerText = "Noto‘g‘ri... qayta urinib ko‘ring💛";
+    }
+}
+
+function openCard() {
+    window.location.href = "card.html";
+}
+
+// кнопка "Нет" убегает
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover", function() {
+    noBtn.style.position = "absolute";
+    noBtn.style.top = Math.random() * 80 + "%";
+    noBtn.style.left = Math.random() * 80 + "%";
+});
+</script>
+
+</body>
+</html>

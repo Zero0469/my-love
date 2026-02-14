@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Для тебя</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    background: url("PARIS.jpg") no-repeat center center/cover;
+    position: relative;
+    padding: 40px 20px;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 100%;
+    background: rgba(0,0,0,0.75);
+    top: 0;
+    left: 0;
+}
+
+.card {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    padding: 60px;
+    background: rgba(0,0,0,0.65);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+}
+
+.photo-wrapper {
+    width: 220px;
+    height: 220px;
+    margin: 0 auto 40px auto;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.photo-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+}
+
+h1 {
+    font-weight: 400;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.poem {
+    font-size: 18px;
+    line-height: 1.9;
+    white-space: pre-line;
+}
+
+.signature {
+    margin-top: 50px;
+    font-size: 22px;
+    opacity: 0.9;
+}
+
+@media (max-width: 600px) {
+    .photo-wrapper {
+        width: 170px;
+        height: 170px;
+    }
+
+    .card {
+        padding: 30px;
+    }
+
+    .poem {
+        font-size: 16px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+<div class="photo-wrapper">
+    <img src="GULASAL.jpg" alt="Её фото">
+</div>
+
+<h1>Для тебя</h1>
+
+<div class="poem">
+Они идут, держась за руки,
+И мир становится теплей.
+Им не страшны ни дождь, ни вьюги —
+Вдвоём ведь сердце веселей.
+
+Он ей — улыбку, нежный взгляд,
+Она ему — тепло в ответ.
+И даже самый хмурый день
+Для них как солнечный рассвет.
+
+Пусть годы мчатся не спеша,
+Любовь хранит их навсегда.
+Когда два сердца — как одно,
+Счастливой кажется судьба.
+</div>
+
+<div class="signature">
+С любовью,Марсель✨
+</div>
+
+</div>
+
+</body>
+</html>
